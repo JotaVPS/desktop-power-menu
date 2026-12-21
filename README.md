@@ -3,10 +3,10 @@
 Previews of the Windhawk mod.
 
 ## Radial
-![Radial](radial.png)
+![Radial](radial-small.png)
 
 ## Fan
-![Fan](fan.png)
+![Fan](fan-small.png)
 
 ## Pills
-![Pills](pills.png)
+![Pills](pills-small.png)
